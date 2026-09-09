@@ -1,0 +1,6 @@
+{
+  "name": "Maison Éléa - Hôtel de Luxe Abidjan",
+  "description": "Site officiel de Maison Éléa, hôtel 5 étoiles d'exception à Abidjan. Chambres et suites de prestige, restaurant gastronomique, spa bien-être et hospitalité ivoirienne raffinée.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
